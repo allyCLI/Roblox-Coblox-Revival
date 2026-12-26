@@ -1,0 +1,7 @@
+{
+  "buildPath": "",
+  "serverUrl": "http://localhost:4000",
+  "placesDir": "places",
+  "placeId": null,
+  "patchHosts": true
+}
