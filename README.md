@@ -1,4 +1,4 @@
-# Necropolis
+# Roblox Coblox Revival Stack
 
 Self-hosted Coblox revival stack: a Roblox-style website/API, a React frontend, a client
 bootstrapper/patcher and TLS research notes for legacy Roblox client builds (target build
